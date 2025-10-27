@@ -1,0 +1,66 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Theme Customizer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container">
+      <!-- Customizer Sidebar -->
+      <aside class="customizer-panel glass">
+        <h2>🎨 Theme Customizer</h2>
+        <p class="subtitle">Customize your brand style in real-time!</p>
+
+        <div class="control-group">
+          <label for="colorPicker">Primary Color</label>
+          <input type="color" id="colorPicker" value="#0073aa">
+        </div>
+
+        <div class="control-group">
+          <label for="bgPicker">Background Color</label>
+          <input type="color" id="bgPicker" value="#ffffff">
+        </div>
+
+        <div class="control-group">
+          <label for="fontSelect">Font Family</label>
+          <select id="fontSelect">
+            <option value="'Poppins', sans-serif">Poppins</option>
+            <option value="'Roboto', sans-serif">Roboto</option>
+            <option value="'Georgia', serif">Georgia</option>
+            <option value="Arial, sans-serif">Arial</option>
+          </select>
+        </div>
+
+        <div class="control-group toggle">
+          <label for="darkModeToggle">Dark Mode</label>
+          <label class="switch">
+            <input type="checkbox" id="darkModeToggle">
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <footer>
+          <p>Built with ❤️ for a better UI/UX</p>
+        </footer>
+      </aside>
+
+      <!-- Preview Area -->
+      <main class="preview">
+        <header>
+          <h1 id="site-title">My Awesome Brand</h1>
+        </header>
+
+        <section class="hero glass">
+          <h2>Welcome to My Website</h2>
+          <p>Experiment with colors, fonts, and modes — everything updates live!</p>
+          <button>Get Started</button>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
